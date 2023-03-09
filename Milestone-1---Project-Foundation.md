@@ -12,4 +12,4 @@
 - Located [here](https://github.com/users/rhit-koenignm/projects/2)
 
 ## Potential Code Smells
-- TBD
+- Refactor TroubleshootingTree to use a DAG data structure
