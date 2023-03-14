@@ -5,10 +5,16 @@ We will be interacting with our advisor through our Github repository, project, 
 ## Potential Features
 
 1. Cut back on functionality in order to get to fully-working app
-2. Firebase
-3. Appearance
+  - Speculative generality: Code that was written for future functionality and then unused
+2. Update app to make use of storing data in Firebase
+  - Data class: Dumb classes that represent entities from Firebase
+  - Dead code: Diagnosis adapter, not yet implemented
+3. Improve appearance of application
+  - Switch statements: Switching on parts of app appearance
+  - Primitive obsession: Parts of the UI should be constrained to valid makes and models, not just free-form text input
 4. Handling of data (suggest symptoms, problems, etc.)
-5. Google maps
+  - Long method: Handling of data could be refactored into smaller subparts (for troubleshooting)
+5. Use Google maps to see local auto shops
 
 ### Milestone 2
 - TBD
