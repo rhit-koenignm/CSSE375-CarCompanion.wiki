@@ -6,6 +6,7 @@ We will be interacting with our advisor through our Github repository, project, 
 
 1. Cut back on functionality in order to get to fully-working app
   - Speculative generality: Code that was written for future functionality and then unused
+  - Shotgun Surgery: Updating deprecated kotlin code to handle binding and fragment functionality
 2. Update app to make use of storing data in Firebase
   - Data class: Dumb classes that represent entities from Firebase
   - Dead code: Diagnosis adapter, not yet implemented
