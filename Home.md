@@ -4,6 +4,10 @@ The below documentation pertains to the CSSE483 project, to view the documention
 ***
 [Project Documentation Folder](https://drive.google.com/drive/folders/1s2JElhMXYa3A3slnWeXDF4w8EhFXK4or?usp=share_link)
 
+The final demo video can be found here: https://rose-hulman.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=79aff347-5465-47e2-bb40-b000014e2359
+
+Our final [Milestone 4 documentation](https://docs.google.com/document/d/1QoTDJT-CoqA3tIKvGvaXW9UCVmiPW3QXVyVzxhjhZHw) includes a guide for installing and building our application. A final APK can also be downloaded from our CI deployement [here](https://github.com/rhit-koenignm/CSSE375-CarCompanion/actions/runs/4962287091).
+
 ### Project Intro:
 
 The Car Companion is an app designed to help users pinpoint car problems based on certain behaviors, and assist with small repairs or find resources for getting help nearby. Based on personal experience, we know what it feels like when you are an hour away from home and your car either breaks down on the road or when you’re leaving to go back; sometimes, you just don’t know what to do. When you’re alone in the middle of nowhere and you may or may not have cell service, how do you know where to even start doing anything?
